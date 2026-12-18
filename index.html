@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlideUp by Brownie | Ice skates that grow with your child</title>
+<meta name="claude:search" content="Company website for Brownie (company no. 34), maker of GlideUp, a customizable ice skate for kids aged 6 to 15 with swappable blades and heat-molding foam. Sections cover the company, product, features, a demo order form, customer feedback, team and growth plan. Icy blue, mint and chocolate-pink look with snowflakes. Resembles a startup landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ice:#EEF5FF;--sky:#D3E6FF;--navy:#15406E;--blue:#1F6FB5;--teal:#25B9AB;--coral:#FF6B6B;--choc:#6B3E2E;--pink:#F7A1B8;--cream:#FFF5EA;--ink:#1B2B3F;--card:#fff;--r:22px;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--ice);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;letter-spacing:.01em;color:var(--navy);line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:84px 0;position:relative}
+.eyebrow{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+h2{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:14px}
+.lead{font-size:1.15rem;max-width:660px;color:#3a4d66}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:800 1rem Nunito,sans-serif;padding:14px 26px;border-radius:999px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--coral);color:#fff;box-shadow:0 8px 0 #d94f4f}
+.btn.p:hover{box-shadow:0 10px 0 #d94f4f}
+.btn.s{background:#fff;color:var(--navy);box-shadow:0 8px 0 #bcd3ee}
+.card{background:var(--card);border-radius:var(--r);padding:26px;box-shadow:0 10px 30px rgba(21,64,110,.09);border:2px solid #e3eefc}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}section{padding:60px 0}}
+@media(min-width:861px) and (max-width:1020px){.g4{grid-template-columns:repeat(2,1fr)}}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(238,245,255,.92);backdrop-filter:blur(10px);border-bottom:2px solid #dbe9fb}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--cream);border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.brand b{font:400 1.45rem "Lilita One";color:var(--navy)}
+.brand small{display:block;font-size:.68rem;font-weight:800;color:var(--choc);letter-spacing:.1em;text-transform:uppercase;margin-top:-4px}
+nav ul{display:flex;gap:4px;list-style:none;padding:0}
+nav a.l{display:block;padding:8px 13px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.95rem;color:var(--navy)}
+nav a.l:hover,nav a.l.on{background:var(--sky)}
+.menu{display:none;background:var(--navy);color:#fff;border:0;border-radius:12px;padding:9px 14px;font:800 .95rem Nunito;cursor:pointer}
+@media(max-width:980px){.menu{display:block}nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:12px 22px 18px;border-bottom:2px solid #dbe9fb}nav ul.open{display:flex}}
+/* hero */
+.hero{background:linear-gradient(180deg,#c9dcff 0%,#e6f0ff 62%,var(--ice) 100%);padding:70px 0 120px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 90px}}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.6rem);margin:6px 0 16px}
+.hero h1 em{font-style:normal;color:var(--blue);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:12px;background:var(--pink);opacity:.55;z-index:-1;border-radius:6px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}
+.pill{background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;font-size:.9rem;color:var(--navy);box-shadow:0 4px 0 #c3d8f3}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hill{position:absolute;left:0;right:0;bottom:-2px;height:110px}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-20px;color:#fff;opacity:.85;animation:fall linear infinite;font-style:normal}
+@keyframes fall{to{transform:translateY(760px) rotate(200deg)}}
+.heroart{position:relative}
+.heroart svg{width:100%;height:auto;filter:drop-shadow(0 22px 24px rgba(21,64,110,.25));animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.badge{position:absolute;background:#fff;border-radius:18px;padding:10px 14px;font-weight:800;font-size:.85rem;box-shadow:0 8px 20px rgba(21,64,110,.18);color:var(--navy)}
+.badge b{display:block;font:400 1.4rem "Lilita One";color:var(--coral)}
+/* about */
+.about{background:#fff}
+.aboutgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+@media(max-width:860px){.aboutgrid{grid-template-columns:1fr}}
+.logobox{background:var(--cream);border-radius:34px;padding:26px;text-align:center;border:3px dashed #f1cfa9;transform:rotate(-2deg)}
+.logobox img{width:100%;max-width:300px;border-radius:24px}
+.logobox p{font:400 1.2rem "Lilita One";color:var(--choc);margin-top:10px}
+.mission{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:var(--r);padding:26px 28px;margin:22px 0}
+.mission h3{color:#9fe6df;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;font-family:Nunito;font-weight:800;margin-bottom:6px}
+.mission p{font-size:1.25rem;font-weight:700}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:560px){.vals{grid-template-columns:1fr}}
+.val{background:var(--ice);border-radius:18px;padding:16px;font-weight:700}
+.val span{font-size:1.7rem;display:block}
+.val b{display:block;color:var(--navy);font-weight:800}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.facts span{background:var(--sky);color:var(--navy);padding:6px 14px;border-radius:999px;font-weight:800;font-size:.85rem}
+/* problem */
+.problem{background:var(--ice)}
+.pair{display:grid;grid-template-columns:1fr 58px 1fr;gap:0;align-items:stretch;margin-top:12px}
+.pair>div{padding:18px 22px;font-weight:700}
+.pair .bad{background:#fff0ef;border-radius:18px 0 0 18px;color:#8a2d2d;border:2px solid #ffd2cf;border-right:0}
+.pair .arrow{background:var(--coral);color:#fff;display:grid;place-items:center;font-size:1.5rem;padding:0}
+.pair .good{background:#e6faf7;border-radius:0 18px 18px 0;color:#0d5f57;border:2px solid #b5ece5;border-left:0}
+.pair small{display:block;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;opacity:.75}
+@media(max-width:700px){.pair{grid-template-columns:1fr}.pair .arrow{height:40px;transform:rotate(90deg)}.pair .bad,.pair .good{border-radius:18px;border:2px solid}}
+/* product */
+.product{background:linear-gradient(180deg,#fff,#eaf3ff)}
+.benefit{text-align:center}
+.benefit .ic{width:74px;height:74px;border-radius:24px;display:grid;place-items:center;font-size:2.2rem;margin:0 auto 12px;transform:rotate(-5deg)}
+.benefit h3{font-size:1.45rem;margin-bottom:6px}
+.agebar{display:flex;gap:14px;align-items:center;background:var(--navy);color:#fff;border-radius:var(--r);padding:20px 26px;margin-top:26px;flex-wrap:wrap}
+.agebar b{font:400 2.6rem "Lilita One";color:#9fe6df}
+.agebar p{flex:1;min-width:220px}
+/* features */
+.features{background:var(--navy);color:#fff}
+.features h2,.features h3{color:#fff}.features .lead{color:#cfe0f6}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 18px}
+.tab{border:2px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:800 1rem Nunito;padding:10px 20px;border-radius:999px;cursor:pointer}
+.tab[aria-selected=true]{background:#fff;color:var(--navy);border-color:#fff}
+.bladepanel{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;background:rgba(255,255,255,.08);border-radius:var(--r);padding:28px;align-items:center}
+@media(max-width:860px){.bladepanel{grid-template-columns:1fr}}
+.bladepanel h3{font-size:2rem}
+.meter{display:flex;gap:8px;margin-top:16px;align-items:center;font-weight:800;font-size:.9rem}
+.meter i{width:44px;height:12px;border-radius:6px;background:rgba(255,255,255,.2)}
+.meter i.on{background:var(--teal)}
+.bladepanel svg{width:100%;height:auto}
+.feat{margin-top:22px}
+.feat .card{background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.14);box-shadow:none;color:#e8f1fc}
+.feat .card h3{font-size:1.5rem;margin:8px 0}
+.feat .ic{font-size:2.2rem}
+.passport{display:grid;gap:8px;margin-top:12px}
+.stamp{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:2px dashed rgba(255,255,255,.35);border-radius:14px;padding:9px 12px;font-weight:700;cursor:pointer;color:#fff;font:700 .95rem Nunito;text-align:left;width:100%}
+.stamp .em{filter:grayscale(1);opacity:.5;font-size:1.3rem;transition:.2s}
+.stamp[aria-pressed=true]{background:rgba(37,185,171,.25);border:2px solid var(--teal)}
+.stamp[aria-pressed=true] .em{filter:none;opacity:1;transform:scale(1.2)}
+.stamp small{margin-left:auto;font-weight:800;opacity:.7}
+.passnote{font-size:.85rem;opacity:.8;margin-top:8px}
+/* impact */
+.impact{background:#fff}
+.imp{position:relative;padding-top:42px}
+.imp .n{position:absolute;top:-22px;left:22px;font:400 1.9rem "Lilita One";background:var(--pink);color:var(--choc);width:54px;height:54px;border-radius:18px;display:grid;place-items:center;transform:rotate(-6deg)}
+.imp h3{font-size:1.4rem;margin-bottom:6px}
+/* buy */
+.buy{background:linear-gradient(180deg,#d9e9ff,#c3dbff)}
+.shop{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:start;margin-top:30px}
+@media(max-width:900px){.shop{grid-template-columns:1fr}}
+.pricecard{text-align:center;background:#fff}
+.price{font:400 4.2rem "Lilita One";color:var(--coral);line-height:1}
+.price small{font-size:1.1rem;color:var(--navy)}
+.pricecard ul{list-style:none;padding:0;text-align:left;margin:16px 0;font-weight:700}
+.pricecard li{padding:6px 0 6px 30px;position:relative}
+.pricecard li::before{content:"✔";position:absolute;left:0;color:var(--teal);font-weight:800}
+.mode{display:inline-flex;background:var(--sky);border-radius:999px;padding:5px;margin-bottom:18px}
+.mode button{border:0;background:transparent;font:800 .95rem Nunito;padding:9px 20px;border-radius:999px;cursor:pointer;color:var(--navy)}
+.mode button[aria-selected=true]{background:var(--navy);color:#fff}
+label.fl{display:block;font-weight:800;font-size:.88rem;color:var(--navy);margin:14px 0 6px}
+input[type=text],input[type=email],input[type=number],select,textarea{width:100%;font:600 1rem Nunito;padding:12px 14px;border-radius:14px;border:2px solid #cfe0f5;background:#f8fbff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--sky);border-color:var(--blue)}
+.lv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lv label{cursor:pointer}
+.lv input{position:absolute;opacity:0;pointer-events:none}
+.lv span{display:block;border:2px solid #cfe0f5;border-radius:16px;padding:12px 10px;text-align:center;font-weight:800;color:var(--navy);background:#f8fbff;font-size:.92rem}
+.lv span em{display:block;font-style:normal;font-weight:600;font-size:.75rem;color:#5b7088}
+.lv input:checked+span{border-color:var(--coral);background:#fff2f1;box-shadow:0 0 0 3px #ffd6d3}
+.lv input:focus-visible+span{outline:3px solid var(--blue)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.total{display:flex;justify-content:space-between;align-items:center;background:var(--cream);border-radius:16px;padding:14px 18px;margin:18px 0 14px;font-weight:800}
+.total b{font:400 1.9rem "Lilita One";color:var(--choc)}
+.chk{display:flex;gap:10px;align-items:center;font-weight:700;margin-top:14px}
+.chk input{width:20px;height:20px;accent-color:var(--coral)}
+.demo{background:#fff8d9;border:2px solid #f5df7e;color:#6b5a0b;font-weight:700;font-size:.88rem;border-radius:14px;padding:10px 14px;margin-bottom:16px}
+.thanks{display:none;text-align:center;padding:26px 10px}
+.thanks.show{display:block}
+.thanks .big{font-size:3.4rem}
+.channels{margin-top:34px}
+.ch h3{font-size:1.2rem;margin-bottom:6px}
+.ch li{margin-left:18px;font-weight:600;font-size:.95rem}
+.hidden{display:none!important}
+/* reviews */
+.reviews{background:#fff}
+.stars{color:#ffb21e;letter-spacing:2px;font-size:1.15rem}
+.rv .who{font-weight:800;color:var(--navy);margin-top:12px;display:flex;align-items:center;gap:10px}
+.rv .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff}
+.tag{display:inline-block;background:#fff3c4;color:#7a6200;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border-radius:999px;margin-left:auto}
+.tag.real{background:#d6f5ef;color:#0d5f57}
+.rate{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}
+.rate input{position:absolute;opacity:0}
+.rate label{font-size:2rem;color:#d3deeb;cursor:pointer;line-height:1}
+.rate input:checked~label,.rate label:hover,.rate label:hover~label{color:#ffb21e}
+.rate input:focus-visible+label{outline:3px solid var(--blue);border-radius:6px}
+/* team */
+.team{background:var(--ice)}
+.member{text-align:center}
+.member .av{width:84px;height:84px;border-radius:30px;margin:0 auto 12px;display:grid;place-items:center;font:400 2rem "Lilita One";color:#fff;transform:rotate(-4deg)}
+.member:nth-child(even) .av{transform:rotate(4deg)}
+.member h3{font-size:1.25rem}
+.member p{font-weight:700;color:#5b7088;font-size:.92rem}
+.ceo{background:linear-gradient(135deg,#fff,#ffeef3);border-color:var(--pink)}
+/* growth */
+.growth{background:linear-gradient(180deg,#fff,#dcebff)}
+.bars{display:flex;gap:22px;align-items:flex-end;height:250px;padding:0 10px;border-bottom:3px solid var(--navy)}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar div{width:100%;max-width:130px;border-radius:16px 16px 0 0;background:linear-gradient(180deg,var(--teal),var(--blue));transition:height .9s cubic-bezier(.2,.8,.2,1);height:0;position:relative}
+.bar b{font:400 1.3rem "Lilita One";color:var(--navy);margin-bottom:6px}
+.barl{display:flex;gap:22px;padding:8px 10px 0;font-weight:800;color:var(--navy);text-align:center}
+.barl div{flex:1}
+.barl small{display:block;font-weight:600;color:#5b7088;font-size:.82rem}
+.kpi{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:700px){.kpi{grid-template-columns:1fr}.bars,.barl{gap:10px}}
+.kpi .card{padding:18px}
+.kpi h3{font-size:1.5rem}
+.kpi p{font-weight:700;font-size:.92rem;color:#455b75}
+table{width:100%;border-collapse:collapse;font-weight:700;font-size:.95rem}
+th,td{padding:10px 8px;text-align:right;border-bottom:2px solid #e3eefc}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--navy);font-weight:800}
+.split{display:flex;height:34px;border-radius:12px;overflow:hidden;margin:14px 0 8px;font-weight:800;font-size:.8rem;color:#fff}
+.split span{display:grid;place-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;font-weight:700;font-size:.85rem;color:#455b75}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+.invest{margin-top:34px;background:var(--navy);color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+@media(max-width:860px){.invest{grid-template-columns:1fr}}
+.invest h3{color:#fff;font-size:2.2rem}
+.invest p{color:#cfe0f6}
+.money{display:grid;gap:8px}
+.money div{display:flex;justify-content:space-between;background:rgba(255,255,255,.1);border-radius:14px;padding:10px 16px;font-weight:800}
+.money b{font:400 1.2rem "Lilita One";color:#9fe6df}
+footer{background:#0e2a4a;color:#bcd0e8;padding:40px 0;font-weight:600}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:#9fe6df;font-weight:800}
+.fine{font-size:.85rem;color:#5b7088;margin-top:10px}
+button,input,select,textarea,.btn,.tab,.stamp,.mode button,.menu{font-family:Nunito,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Brownie home">
+      <img src="logo.png" alt="Brownie logo">
+      <span><b>GlideUp</b><small>by Brownie</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a class="l" href="#about">About</a></li>
+        <li><a class="l" href="#product">Product</a></li>
+        <li><a class="l" href="#features">Features</a></li>
+        <li><a class="l" href="#impact">Impact</a></li>
+        <li><a class="l" href="#buy">Buy</a></li>
+        <li><a class="l" href="#reviews">Feedback</a></li>
+        <li><a class="l" href="#team">Team</a></li>
+        <li><a class="l" href="#growth">Growth</a></li>
+      </ul>
+    </nav>
+    <button class="menu" id="menubtn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" style="padding-bottom:120px">
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Brownie presents · GlideUp</span>
+      <h1>Ice skates that <em>grow up</em> with your child.</h1>
+      <p class="lead">A customizable ice skate for kids aged 6–15. The boot molds to their feet, the blades swap as their skills improve, and every new move earns a reward.</p>
+      <div class="cta">
+        <a class="btn p" href="#buy">Get GlideUp · $92</a>
+        <a class="btn s" href="#features">See how it works</a>
+      </div>
+      <div class="pills">
+        <span class="pill">⛸️ 3 swappable blade levels</span>
+        <span class="pill">🔥 Heat-molding foam</span>
+        <span class="pill">🏅 Skill Passport app</span>
+      </div>
+    </div>
+    <div class="heroart" aria-hidden="true">
+      <svg viewBox="0 0 440 360" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="225" cy="330" rx="190" ry="16" fill="#9ec0ee" opacity=".55"/>
+        <!-- blade -->
+        <path d="M60 296 H372 Q398 296 392 270 Q386 288 366 288 H72 Q52 288 60 296Z" fill="#c9d6e6"/>
+        <rect x="70" y="262" width="312" height="26" rx="8" fill="#eaf1fa"/>
+        <rect x="96" y="246" width="14" height="22" fill="#9bb0c8"/><rect x="300" y="246" width="14" height="22" fill="#9bb0c8"/>
+        <path d="M70 288 H382" stroke="#7f97b3" stroke-width="3"/>
+        <!-- boot -->
+        <path d="M118 36 Q118 18 150 18 H196 Q216 18 218 40 L224 150 Q300 158 352 196 Q378 214 372 240 Q368 256 346 256 H112 Q92 256 92 236 Z" fill="#15406E"/>
+        <path d="M118 36 Q118 18 150 18 H196 Q216 18 218 40 L220 86 H116 Z" fill="#25B9AB"/>
+        <path d="M92 214 H350 Q372 224 372 240 Q368 256 346 256 H112 Q92 256 92 236Z" fill="#fff"/>
+        <path d="M92 236 H372" stroke="#FF6B6B" stroke-width="7"/>
+        <g fill="#fff">
+          <circle cx="226" cy="152" r="7"/><circle cx="262" cy="160" r="7"/><circle cx="298" cy="172" r="7"/>
+        </g>
+        <path d="M222 148 L262 158 L298 170" stroke="#FF6B6B" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <rect x="124" y="108" width="92" height="20" rx="10" fill="#FF6B6B"/>
+        <circle cx="170" cy="118" r="5" fill="#fff"/>
+        <text x="146" y="62" font-family="Lilita One,sans-serif" font-size="26" fill="#15406E">UP</text>
+        <path d="M130 188 q20 -14 40 0" stroke="#9fe6df" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <rect x="104" y="150" width="14" height="48" rx="6" fill="#F7A1B8" opacity=".95"/>
+      </svg>
+      <div class="badge" style="left:-4px;top:22px"><b>6–15</b>years old</div>
+      <div class="badge" style="right:0;top:92px"><b>$15</b>trade-in credit</div>
+      <div class="badge" style="left:20px;bottom:30px"><b>Level 1→3</b>swap blades</div>
+    </div>
+  </div>
+  <svg class="hill" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C240 10 420 100 720 60 C1000 20 1200 100 1440 50 V110 H0Z" fill="#EEF5FF"/></svg>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap aboutgrid">
+    <div class="logobox">
+      <img src="logo.png" alt="Brownie logo: a bitten chocolate brownie with pink lettering">
+      <p>Company Brownie · No. 34</p>
+    </div>
+    <div>
+      <span class="eyebrow">About us</span>
+      <h2>Hi, we're Brownie.</h2>
+      <p class="lead">We're a student startup (company SR34 in the Asia Business Simulation) building ice skates for children that last longer, feel better and keep kids coming back to the rink.</p>
+      <div class="mission">
+        <h3>Our mission</h3>
+        <p>Make ice skating accessible, enjoyable, and sustainable, inspiring more children to start skating and stay active.</p>
+      </div>
+      <div class="vals">
+        <div class="val"><span>🧒</span><b>Accessible</b>Beginner-friendly from day one</div>
+        <div class="val"><span>🎉</span><b>Enjoyable</b>Comfort and rewards that keep kids smiling</div>
+        <div class="val"><span>♻️</span><b>Sustainable</b>Swap parts, trade in, donate</div>
+      </div>
+      <div class="facts"><span>Company name: Brownie</span><span>Company number: 34</span><span>Launch market: Vietnam</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem" id="problem">
+  <div class="wrap">
+    <span class="eyebrow">Why we built it</span>
+    <h2>Why do so many kids quit skating?</h2>
+    <p class="lead">Beginner skates were not made for growing feet or wobbly first steps. We looked at what goes wrong and designed an answer for each problem.</p>
+    <div style="margin-top:28px;display:grid;gap:14px">
+      <div class="pair"><div class="bad"><small>The problem</small>Blades have a curved back and sharp front, so beginners slip or trip.</div><div class="arrow">→</div><div class="good"><small>GlideUp</small>Level 1 blade is flat and stable, so balance comes easily on day one.</div></div>
+      <div class="pair"><div class="bad"><small>The problem</small>Stiff boots cause discomfort, blisters and pain.</div><div class="arrow">→</div><div class="good"><small>GlideUp</small>Heat-molding foam warms up and matches the shape of your child's foot.</div></div>
+      <div class="pair"><div class="bad"><small>The problem</small>Kids' feet grow fast, so skates in good condition get thrown away.</div><div class="arrow">→</div><div class="good"><small>GlideUp</small>An adjustable boot with swappable parts, plus trade-in and donation.</div></div>
+      <div class="pair"><div class="bad"><small>The problem</small>No adaptability for young beginners, so confidence drops and kids quit.</div><div class="arrow">→</div><div class="good"><small>GlideUp</small>Three blade levels and a Skill Passport that rewards every new move.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="product" id="product">
+  <div class="wrap">
+    <span class="eyebrow">The product</span>
+    <h2>Meet GlideUp.</h2>
+    <p class="lead">A customizable ice skate for kids that grows with their feet and their skill level. A comfy, adjustable boot. Blades kids swap as they get better. Fun rewards when they learn new moves.</p>
+    <div class="grid g3" style="margin-top:34px">
+      <div class="card benefit"><div class="ic" style="background:#ffe1de">🛡️</div><h3>Stop early falls</h3><p>Helps beginners balance easily on day one, so they don't slip backward or trip.</p></div>
+      <div class="card benefit"><div class="ic" style="background:#d9f5f1">☁️</div><h3>Comfy right away</h3><p>The boot molds softly to your child's foot: no blisters, no pain.</p></div>
+      <div class="card benefit"><div class="ic" style="background:#ffe9c9">💰</div><h3>Save money, cut waste</h3><p>Parents swap parts as kids grow. Outgrown skates are cleaned and donated to kids in need.</p></div>
+    </div>
+    <div class="agebar"><b>Ages 6–15</b><p>From a first wobbly lap to jumps and spins, one GlideUp skate supports your child at every step.</p><a class="btn p" href="#buy">Shop now</a></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="wrap">
+    <span class="eyebrow" style="color:#9fe6df">Key features</span>
+    <h2>Built to grow with every glide.</h2>
+    <p class="lead">Try the blade levels below, then collect a few Skill Passport stamps.</p>
+
+    <div class="tabs" role="tablist" aria-label="Blade level">
+      <button class="tab" role="tab" aria-selected="true" data-lv="0">Level 1 · Discover</button>
+      <button class="tab" role="tab" aria-selected="false" data-lv="1">Level 2 · Learn</button>
+      <button class="tab" role="tab" aria-selected="false" data-lv="2">Level 3 · Perform</button>
+    </div>
+    <div class="bladepanel" aria-live="polite">
+      <div>
+        <h3 id="bladeTitle">3-Level Swappable Blades</h3>
+        <p id="bladeText" style="font-size:1.12rem;margin-top:8px"></p>
+        <div class="meter" id="m1">Stability <span id="m1b" style="display:flex;gap:8px"></span></div>
+        <div class="meter" id="m2">Grip & turns <span id="m2b" style="display:flex;gap:8px"></span></div>
+        <div class="meter" id="m3">Speed & jumps <span id="m3b" style="display:flex;gap:8px"></span></div>
+      </div>
+      <svg viewBox="0 0 400 150" aria-hidden="true"><rect x="20" y="20" width="360" height="26" rx="10" fill="#9bb0c8"/><path id="bladeShape" d="M20 56 H380 Q392 56 388 90 Q380 120 340 118 H60 Q20 118 20 56Z" fill="#eaf1fa"/><path id="bladeEdge" d="M30 114 H370" stroke="#25B9AB" stroke-width="6" stroke-linecap="round"/><text x="200" y="98" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="28" fill="#15406E" id="bladeLabel">LEVEL 1</text></svg>
+    </div>
+
+    <div class="grid g3 feat">
+      <div class="card"><div class="ic">🔥</div><h3>Soft, adjustable padding</h3><p>Heat-molding foam warms up to match your child's foot shape. The boot is adjustable, so one pair fits through growth spurts.</p></div>
+      <div class="card"><div class="ic">📱</div><h3>Skill Passport app</h3><p>Track progress to unlock patches, stickers and charms, and get a reminder when it's time to swap blades. Tap a stamp to try it:</p>
+        <div class="passport" id="passport"></div><p class="passnote" id="passnote"></p></div>
+      <div class="card"><div class="ic">♻️</div><h3>$15 trade-in &amp; donation</h3><p>Outgrown skates? Bring them to a trade-in counter for $15 credit. We clean them and donate them to children who'd love to start skating.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="impact" id="impact">
+  <div class="wrap">
+    <span class="eyebrow">Active Economy</span>
+    <h2>More kids on the ice, for longer.</h2>
+    <p class="lead">GlideUp is designed for recreational and beginner skaters, and it lowers the barriers that keep families off the rink.</p>
+    <div class="grid g3" style="margin-top:46px">
+      <div class="card imp"><div class="n">1</div><h3>Beginner-friendly</h3><p>Makes recreational skating easier to start. Children begin at their level and progress with one pair of skates.</p></div>
+      <div class="card imp"><div class="n">2</div><h3>Comfort first</h3><p>Discomfort is a big reason to quit. The liner adapts to each child's foot, so more children are willing to skate.</p></div>
+      <div class="card imp"><div class="n">3</div><h3>Hobby into habit</h3><p>Personal milestones and rewards give children clear goals to work toward, so skating becomes a lasting habit.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUY -->
+<section class="buy" id="buy">
+  <div class="wrap">
+    <span class="eyebrow">Buy GlideUp</span>
+    <h2>Pick your level. Lace up.</h2>
+    <p class="lead">Order for your own child, or get a bulk quote for your rink, club or school.</p>
+    <div class="shop">
+      <div class="card pricecard">
+        <div style="font-size:3rem">⛸️</div>
+        <h3 style="font-size:1.8rem">GlideUp Skates</h3>
+        <div class="price">$92 <small>/ pair</small></div>
+        <ul>
+          <li>Adjustable boot with heat-molding foam</li>
+          <li>Choose your starting blade level</li>
+          <li>Skill Passport app access</li>
+          <li>$15 credit when you trade in an outgrown pair</li>
+        </ul>
+        <p class="fine">Ages 6–15 · Sold in Vietnam first, then Southeast Asia</p>
+      </div>
+      <div class="card">
+        <div class="mode" role="tablist" aria-label="Order type">
+          <button role="tab" aria-selected="true" id="mB2C">For my child</button>
+          <button role="tab" aria-selected="false" id="mB2B">Rink / club / school</button>
+        </div>
+        <div class="demo">Demo store: this is a prototype for the Asia Business Simulation. Nothing is charged and no order is placed.</div>
+
+        <form id="orderForm" novalidate>
+          <label class="fl">Starting blade level</label>
+          <div class="lv">
+            <label><input type="radio" name="level" id="lv1" value="Level 1 · Discover" checked><span>Level 1<em>Discover · flat &amp; stable</em></span></label>
+            <label><input type="radio" name="level" id="lv2" value="Level 2 · Learn"><span>Level 2<em>Learn · turns &amp; stops</em></span></label>
+            <label><input type="radio" name="level" id="lv3" value="Level 3 · Perform"><span>Level 3<em>Perform · speed &amp; jumps</em></span></label>
+          </div>
+          <div class="row2">
+            <div><label class="fl" for="qty">Pairs</label><input type="number" id="qty" min="1" max="500" value="1"></div>
+            <div><label class="fl" for="trade">Pairs to trade in ($15 each)</label><input type="number" id="trade" min="0" max="500" value="0"></div>
+          </div>
+          <div class="row2" id="nameRow">
+            <div><label class="fl" for="oname">Your name</label><input type="text" id="oname" autocomplete="name" placeholder="Parent's name"></div>
+            <div><label class="fl" for="oemail">Email</label><input type="email" id="oemail" autocomplete="email" placeholder="you@example.com"></div>
+          </div>
+          <div id="b2bRow" class="hidden">
+            <label class="fl" for="org">Organization</label><input type="text" id="org" placeholder="Ice rink, club or school name">
+            <label class="fl" for="orgtype">Type</label>
+            <select id="orgtype"><option>Ice rink pro shop / arena</option><option>Skating club</option><option>School (bulk order)</option><option>Rental-skate program</option><option>Sports retailer</option></select>
+          </div>
+          <div class="total"><span id="totalLabel">Total</span><b id="total">$92</b></div>
+          <p class="fine" id="orderErr" style="color:#c0392b;font-weight:800;margin:0 0 10px"></p>
+          <button class="btn p" type="submit" id="orderBtn" style="width:100%;justify-content:center">Place pre-order (demo)</button>
+        </form>
+        <div class="thanks" id="thanks" role="status"><div class="big">🎉</div><h3 id="thanksTitle" style="font-size:1.9rem;margin:6px 0"></h3><p id="thanksText"></p><button class="btn s" id="again" style="margin-top:16px">Make another order</button></div>
+      </div>
+    </div>
+
+    <div class="grid g3 channels">
+      <div class="card ch"><h3>🛒 Online</h3><ul><li>This website and the Skill Passport app</li><li>Online shops, including Amazon and sports sites</li><li>Order site and email quotes for rinks and clubs</li></ul></div>
+      <div class="card ch"><h3>🏟️ At the rink</h3><ul><li>In-rink display and sales counters</li><li>Pop-up booths and test days</li><li>$15 trade-in counters</li></ul></div>
+      <div class="card ch"><h3>🤝 Partners</h3><ul><li>Ice rink pro shops and arenas</li><li>Skating clubs and school bulk orders</li><li>Rental-skate trials for lessons</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <span class="eyebrow">Customer feedback</span>
+    <h2>What families tell us.</h2>
+    <p class="lead">We're building GlideUp with parents, kids and coaches. The three cards below are examples of the feedback we're collecting. Add your own and it appears right here.</p>
+    <div class="grid g3" style="margin-top:30px" id="rvList">
+      <div class="card rv"><div class="stars">★★★★★</div><p style="margin-top:8px">"My daughter wobbled less on her first day. The flat Level 1 blade really helped her find her balance."</p><div class="who"><span class="av" style="background:var(--teal)">P</span>Parent of a beginner<span class="tag">Example</span></div></div>
+      <div class="card rv"><div class="stars">★★★★★</div><p style="margin-top:8px">"No sore feet after a long session. The foam feels like it was made for him."</p><div class="who"><span class="av" style="background:var(--coral)">K</span>Young skater, age 9<span class="tag">Example</span></div></div>
+      <div class="card rv"><div class="stars">★★★★☆</div><p style="margin-top:8px">"I like that students can move up a level without buying new boots. Trade-in days would be great at our rink."</p><div class="who"><span class="av" style="background:var(--blue)">C</span>Skating coach<span class="tag">Example</span></div></div>
+    </div>
+
+    <div class="card" style="margin-top:30px;max-width:720px">
+      <h3 style="font-size:1.7rem;margin-bottom:4px">Share your feedback</h3>
+      <p class="fine" style="margin-top:0">Your note is shown on this page in your own browser only, and is not sent to the Brownie team.</p>
+      <form id="fbForm" novalidate>
+        <label class="fl">Your rating</label>
+        <div class="rate" role="radiogroup" aria-label="Rating">
+          <input type="radio" name="rate" id="r5" value="5"><label for="r5" title="5 stars">★</label>
+          <input type="radio" name="rate" id="r4" value="4"><label for="r4" title="4 stars">★</label>
+          <input type="radio" name="rate" id="r3" value="3"><label for="r3" title="3 stars">★</label>
+          <input type="radio" name="rate" id="r2" value="2"><label for="r2" title="2 stars">★</label>
+          <input type="radio" name="rate" id="r1" value="1"><label for="r1" title="1 star">★</label>
+        </div>
+        <div class="row2">
+          <div><label class="fl" for="fbname">Name</label><input type="text" id="fbname" placeholder="First name is fine" maxlength="40"></div>
+          <div><label class="fl" for="fbrole">I am a</label><select id="fbrole"><option>Parent</option><option>Young skater</option><option>Coach</option><option>Rink / club</option></select></div>
+        </div>
+        <label class="fl" for="fbtext">Your feedback</label>
+        <textarea id="fbtext" rows="3" maxlength="300" placeholder="What do you like? What should we improve?"></textarea>
+        <p class="fine" id="fbErr" style="color:#c0392b;font-weight:800"></p>
+        <button class="btn p" type="submit" style="margin-top:12px">Post feedback</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="wrap">
+    <span class="eyebrow">Our team</span>
+    <h2>The people behind Brownie.</h2>
+    <p class="lead">Six students on a mission to get more children onto the ice.</p>
+    <div class="grid g3" style="margin-top:32px">
+      <div class="card member ceo"><div class="av" style="background:var(--coral)">VH</div><h3>Vu Thu Hang</h3><p>CEO</p></div>
+      <div class="card member"><div class="av" style="background:var(--blue)">TL</div><h3>Tran Thuy Lam</h3><p>Team member</p></div>
+      <div class="card member"><div class="av" style="background:var(--teal)">VC</div><h3>Vu Bao Chau</h3><p>Team member</p></div>
+      <div class="card member"><div class="av" style="background:var(--choc)">NH</div><h3>Nguyen Phan Hien</h3><p>Team member</p></div>
+      <div class="card member"><div class="av" style="background:#e58aa5">NK</div><h3>Nguyen Huu Nam Khanh</h3><p>Team member</p></div>
+      <div class="card member"><div class="av" style="background:var(--navy)">DT</div><h3>Dang Anh Thu</h3><p>Team member</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GROWTH -->
+<section class="growth" id="growth">
+  <div class="wrap">
+    <span class="eyebrow">For investors</span>
+    <h2>Where GlideUp is going.</h2>
+    <p class="lead">Our 3-year plan: win Vietnam, expand to neighboring Asian markets, then become a leading adaptive ice-skate brand for children in Asia.</p>
+
+    <div class="grid g2" style="margin-top:34px;align-items:start">
+      <div class="card">
+        <h3 style="font-size:1.5rem;margin-bottom:14px">Sales revenue forecast</h3>
+        <div class="bars" id="bars"></div>
+        <div class="barl"><div>Year 1<small>Vietnam</small></div><div>Year 2<small>Asia expansion</small></div><div>Year 3<small>Asia leader</small></div></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1.5rem;margin-bottom:8px">Plan by year</h3>
+        <table>
+          <tr><th></th><th>Year 1</th><th>Year 2</th><th>Year 3</th></tr>
+          <tr><td>Revenue</td><td>$705,500</td><td>$1,046,722</td><td>$1,691,678</td></tr>
+          <tr><td>Pairs sold</td><td>7,650</td><td>11,350</td><td>17,470</td></tr>
+          <tr><td>Customers</td><td>6,400</td><td>9,400</td><td>14,500</td></tr>
+          <tr><td>Stores</td><td>2</td><td>5</td><td>10</td></tr>
+        </table>
+        <p class="fine">Year 1 goal: become a recognizable ice-skate brand in Vietnam. Year 2: expand into neighboring Asian markets with international partners. Year 3: lead the children's adaptive ice-skate category in Asia.</p>
+      </div>
+    </div>
+
+    <div class="kpi">
+      <div class="card"><h3>Month 8</h3><p>Break-even point in Year 1</p></div>
+      <div class="card"><h3>2 yrs 11 mo</h3><p>Payback period</p></div>
+      <div class="card"><h3>$92</h3><p>Price per pair, with a 20% margin in our cost structure</p></div>
+    </div>
+
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card">
+        <h3 style="font-size:1.4rem">Marketing budget · $58,000</h3>
+        <div class="split"><span style="width:45%;background:var(--blue)">45%</span><span style="width:35%;background:var(--teal)">35%</span><span style="width:20%;background:var(--coral)">20%</span></div>
+        <div class="legend"><span><i style="background:var(--blue)"></i>B2B conversion · $26,000</span><span><i style="background:var(--teal)"></i>B2C conversion · $20,000</span><span><i style="background:var(--coral)"></i>Branding · $12,000</span></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1.4rem">Cost structure of each $92 pair</h3>
+        <div class="split"><span style="width:31%;background:var(--navy)">31%</span><span style="width:25%;background:var(--blue)">25%</span><span style="width:24%;background:var(--teal)">24%</span><span style="width:20%;background:var(--coral)">20%</span></div>
+        <div class="legend"><span><i style="background:var(--navy)"></i>Cost of goods</span><span><i style="background:var(--blue)"></i>Selling</span><span><i style="background:var(--teal)"></i>Management</span><span><i style="background:var(--coral)"></i>Margin</span></div>
+      </div>
+    </div>
+
+    <div class="invest">
+      <div>
+        <h3>Please invest in GlideUp.</h3>
+        <p style="margin-top:8px;font-size:1.1rem">You're not just investing in a pair of skates. You're investing in the moment a child stops saying "I can't" and starts saying "Watch me."</p>
+        <div class="cta"><a class="btn p" href="https://www.canva.com/d/KKTeCXNJdkONgoJ" target="_blank" rel="noopener">View our pitch deck</a></div>
+      </div>
+      <div class="money" aria-label="Funding">
+        <div>Initial cash <b>$500,000</b></div>
+        <div>Loan <b>$50,000</b></div>
+        <div>Investor's share <b>$100,000</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff;font:400 1.4rem 'Lilita One'">GlideUp by Brownie</b><br>Company No. 34 · Asia Business Simulation · Vietnam<br><span style="opacity:.75">Make ice skating accessible, enjoyable, and sustainable.</span></div>
+    <div><a href="https://www.canva.com/d/KKTeCXNJdkONgoJ" target="_blank" rel="noopener">Pitch deck on Canva</a><br><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // menu
+  var mb=document.getElementById('menubtn'),mn=document.getElementById('menu');
+  mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  mn.addEventListener('click',function(e){if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+  // snow
+  var sn=document.getElementById('snow');
+  for(var i=0;i<34;i++){var s=document.createElement('i');s.textContent=Math.random()>.5?'❄':'•';s.style.left=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*16)+'px';s.style.animationDuration=(7+Math.random()*9)+'s';s.style.animationDelay=(-Math.random()*12)+'s';sn.appendChild(s)}
+  // active nav
+  var links=[].slice.call(document.querySelectorAll('nav a.l'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    ['about','product','features','impact','buy','reviews','team','growth'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  }
+  // blade tabs
+  var BL=[
+   {t:'Level 1 · Discover',x:'Flat and stable. Made for first steps, so beginners find their balance on day one and don\u2019t slip backward or trip.',m:[3,1,1],lab:'LEVEL 1',d:'M20 56 H380 Q392 56 388 90 Q380 120 340 118 H60 Q20 118 20 56Z',c:'#25B9AB'},
+   {t:'Level 2 · Learn',x:'Better grip for turning and stopping. For kids who are ready to learn real skating technique.',m:[2,3,2],lab:'LEVEL 2',d:'M20 60 H370 Q398 62 388 94 Q376 118 336 116 H64 Q20 116 20 60Z',c:'#FFB21E'},
+   {t:'Level 3 · Perform',x:'Built for speed and jumps. The blade for confident skaters who are chasing their first performance.',m:[1,2,3],lab:'LEVEL 3',d:'M20 66 H350 Q398 66 392 98 Q384 114 332 112 H74 Q20 112 20 66Z',c:'#FF6B6B'}];
+  function setLv(i){
+    var b=BL[i];document.getElementById('bladeTitle').textContent=b.t;document.getElementById('bladeText').textContent=b.x;
+    ['m1b','m2b','m3b'].forEach(function(id,k){var h='';for(var j=1;j<=3;j++)h+='<i class="'+(j<=b.m[k]?'on':'')+'" style="width:44px;height:12px;border-radius:6px;background:'+(j<=b.m[k]?'#25B9AB':'rgba(255,255,255,.2)')+'"></i>';document.getElementById(id).innerHTML=h});
+    document.getElementById('bladeShape').setAttribute('d',b.d);document.getElementById('bladeEdge').setAttribute('stroke',b.c);document.getElementById('bladeLabel').textContent=b.lab;
+    [].forEach.call(document.querySelectorAll('.tab'),function(t,k){t.setAttribute('aria-selected',k===i)});
+  }
+  [].forEach.call(document.querySelectorAll('.tab'),function(t){t.addEventListener('click',function(){setLv(+t.dataset.lv)})});
+  setLv(0);
+  // passport
+  var P=[['🐧','First skating session','Penguin sticker'],['❄️','First independent glide','Snowflake patch'],['⭐','First successful stop','Golden star'],['🌌','First successful turn','Aurora charm']];
+  var pp=document.getElementById('passport'),pn=document.getElementById('passnote');
+  P.forEach(function(p){var b=document.createElement('button');b.type='button';b.className='stamp';b.setAttribute('aria-pressed','false');b.innerHTML='<span class="em">'+p[0]+'</span><span>'+p[1]+'</span><small>'+p[2]+'</small>';b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');upd()});pp.appendChild(b)});
+  function upd(){var n=pp.querySelectorAll('[aria-pressed=true]').length;pn.textContent=n===0?'Tap a stamp to unlock a reward.':n<4?n+' of 4 unlocked. Keep going!':'All unlocked! Time to check if it\u2019s blade swap time.'}upd();
+  // order
+  var mode='b2c',q=document.getElementById('qty'),tr=document.getElementById('trade'),tot=document.getElementById('total');
+  function money(n){return '$'+n.toLocaleString('en-US')}
+  function calc(){var n=Math.max(1,Math.min(500,parseInt(q.value)||1)),t=Math.max(0,Math.min(n,parseInt(tr.value)||0));var v=n*92-t*15;tot.textContent=money(v);document.getElementById('totalLabel').textContent=(mode==='b2b'?'Estimated quote':'Total')+' ('+n+(n>1?' pairs':' pair')+(t?', '+t+' traded in':'')+')';return{n:n,t:t,v:v}}
+  q.addEventListener('input',calc);tr.addEventListener('input',calc);calc();
+  function setMode(m){mode=m;document.getElementById('mB2C').setAttribute('aria-selected',m==='b2c');document.getElementById('mB2B').setAttribute('aria-selected',m==='b2b');document.getElementById('b2bRow').classList.toggle('hidden',m!=='b2b');document.getElementById('orderBtn').textContent=m==='b2b'?'Request bulk quote (demo)':'Place pre-order (demo)';calc()}
+  document.getElementById('mB2C').onclick=function(){setMode('b2c')};document.getElementById('mB2B').onclick=function(){setMode('b2b')};
+  var of=document.getElementById('orderForm'),th=document.getElementById('thanks');
+  of.addEventListener('submit',function(e){e.preventDefault();
+    var nm=document.getElementById('oname').value.trim(),em=document.getElementById('oemail').value.trim(),er=document.getElementById('orderErr');
+    if(!nm||!/^\S+@\S+\.\S+$/.test(em)){er.textContent='Please add your name and a valid email.';return}
+    if(mode==='b2b'&&!document.getElementById('org').value.trim()){er.textContent='Please add your organization name.';return}
+    er.textContent='';var c=calc(),lv=(document.querySelector('input[name=level]:checked')||{}).value;
+    document.getElementById('thanksTitle').textContent='Thank you, '+nm.split(' ')[0]+'!';
+    document.getElementById('thanksText').textContent=(mode==='b2b'?'Quote request: ':'Pre-order: ')+c.n+' × GlideUp, '+lv+(c.t?', '+c.t+' trade-in':'')+' · '+money(c.v)+'. This is a demo, so nothing was ordered or charged.';
+    of.classList.add('hidden');th.classList.add('show')});
+  document.getElementById('again').onclick=function(){th.classList.remove('show');of.classList.remove('hidden')};
+  // feedback
+  var KEY='glideup-feedback',list=document.getElementById('rvList'),COL=['#25B9AB','#FF6B6B','#1F6FB5','#6B3E2E','#e58aa5'];
+  function esc(s){return s.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function add(f,top){var d=document.createElement('div');d.className='card rv';d.innerHTML='<div class="stars">'+'★'.repeat(f.r)+'☆'.repeat(5-f.r)+'</div><p style="margin-top:8px">"'+esc(f.t)+'"</p><div class="who"><span class="av" style="background:'+COL[f.n.length%5]+'">'+esc(f.n.charAt(0).toUpperCase())+'</span>'+esc(f.n)+', '+esc(f.o.toLowerCase())+'<span class="tag real">You</span></div>';top?list.insertBefore(d,list.firstChild):list.appendChild(d)}
+  var saved=[];try{saved=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){saved=[]}
+  saved.forEach(function(f){add(f,false)});
+  document.getElementById('fbForm').addEventListener('submit',function(e){e.preventDefault();
+    var r=document.querySelector('input[name=rate]:checked'),n=document.getElementById('fbname').value.trim(),t=document.getElementById('fbtext').value.trim(),er=document.getElementById('fbErr');
+    if(!r||!n||t.length<5){er.textContent='Please add a rating, your name and a few words of feedback.';return}
+    er.textContent='';var f={r:+r.value,n:n,o:document.getElementById('fbrole').value,t:t};add(f,true);saved.push(f);try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(x){}
+    document.getElementById('fbtext').value='';document.getElementById('fbname').value='';r.checked=false});
+  // bars
+  var vals=[705500,1046722,1691678],bars=document.getElementById('bars');
+  vals.forEach(function(v){var d=document.createElement('div');d.className='bar';d.innerHTML='<b>$'+(v/1000000).toFixed(2)+'M</b><div data-h="'+Math.round(v/1691678*190)+'"></div>';bars.appendChild(d)});
+  function grow(){[].forEach.call(bars.querySelectorAll('[data-h]'),function(b){b.style.height=b.dataset.h+'px'})}
+  if('IntersectionObserver' in window){var o2=new IntersectionObserver(function(es){if(es[0].isIntersecting){grow();o2.disconnect()}},{threshold:.3});o2.observe(bars)}else grow();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
